@@ -6,7 +6,7 @@
 
 ## Selected code
 
-- **Gearbox Protocol** — I built a shared React component library for five apps and a sign-in SDK for three of them. [See the wallet sign-in integration](https://github.com/Gearbox-protocol/permissionless-safe/pull/27).
+- **Gearbox Protocol** — I built a shared React component library for five apps and a sign-in SDK for three of them.
 - **StorySDK** — I built the visual editor and published SDKs for embedding interactive stories in websites and mobile apps. [Web SDK](https://github.com/StorySDK/web-sdk) · [React Native SDK](https://github.com/StorySDK/react-native-sdk) · [npm](https://www.npmjs.com/package/@storysdk/core)
 
 [More projects and screenshots](https://baycode.dev/) · [LinkedIn](https://www.linkedin.com/in/dabayko/)
